@@ -1,5 +1,11 @@
 # OpenShell v2
 
+![OpenShell v2 — SSH / SFTP desktop workbench](docs/branding/readme-banner.svg)
+
+<p align="center">
+  <a href="#核心特性">核心特性</a> · <a href="#常用快捷键">常用快捷键</a> · <a href="#开发与构建">开发与构建</a> · <a href="https://github.com/brownjasen/OpenShell/releases">Releases</a>
+</p>
+
 基于 **Go + Wails v2 + React + TypeScript + xterm.js** 构建的现代轻量 SSH / SFTP 桌面工作台。  
 编译为**单个免安装 Windows 可执行文件（`OpenShell.exe`）**，无需安装 Java / JRE 或额外运行库目录，双击即开。
 
