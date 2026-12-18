@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+ <title id="title">OpenShell</title>
+ <desc id="desc">OpenShell, a Java Swing SSH and SFTP desktop workbench.</desc>
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset=".65" stop-color="#111A2D"/><stop offset="1" stop-color="#12483C"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#64E5BB" stop-opacity=".9"/><stop offset="1" stop-color="#64E5BB" stop-opacity=".05"/></linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#64E5BB" stroke-opacity=".085" stroke-width="1" fill="none"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="320" rx="22"/></clipPath>
+ </defs>
+ <g clip-path="url(#clip)" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect x="790" width="410" height="320" fill="url(#grid)"/>
+  <circle cx="1084" cy="151" r="188" stroke="#64E5BB" stroke-opacity=".08" stroke-width="1.5" fill="none"/>
+  <circle cx="1084" cy="151" r="223" stroke="#64E5BB" stroke-opacity=".045" stroke-width="1.5" fill="none"/>
+  <rect x="0" y="0" width="8" height="320" fill="#64E5BB"/>
+  <rect x="60" y="60" width="70" height="4" rx="2" fill="url(#fade)"/>
+  <text x="60" y="91" fill="#64E5BB" font-size="15" font-weight="700" letter-spacing="2">OPENSHELL  /  DESKTOP WORKBENCH</text>
+  <text x="60" y="174" fill="#F2F6FF" font-weight="700" font-size="72" letter-spacing="-1.8">OpenShell</text>
+  <text x="60" y="217" fill="#BACBE0" font-weight="400" font-size="24">Remote terminal · SFTP · Resource monitoring</text>
+  <g transform="translate(60 246)"><rect width="93.5" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="46.75" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">JAVA 17</text></g>
+<g transform="translate(163.5 246)"><rect width="76.5" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="38.25" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">SWING</text></g>
+<g transform="translate(250 246)"><rect width="119" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="59.5" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">SSH / SFTP</text></g>
+  <g transform="translate(817 50)">
+<rect x="4" y="15" width="300" height="214" rx="20" fill="#0c1c26" stroke="#64E5BB" stroke-opacity=".48" stroke-width="2"/>
+<rect x="4" y="15" width="300" height="40" rx="20" fill="#1a3838"/><path d="M4 55H304" stroke="#64E5BB" stroke-opacity=".35"/><circle cx="26" cy="35" r="4.5" fill="#64E5BB"/><circle cx="42" cy="35" r="4.5" fill="#85ab9f"/><circle cx="58" cy="35" r="4.5" fill="#436b61"/>
+<text x="23" y="112" font-family="monospace" font-size="42" font-weight="bold" fill="#64E5BB">&gt;_</text>
+<path d="M24 145h126M24 164h96M24 183h118" stroke="#437f73" stroke-width="7" stroke-linecap="round"/><rect x="176" y="75" width="107" height="129" rx="13" fill="#142d31" stroke="#64E5BB" stroke-opacity=".25"/>
+<path d="M191 97h17l7 8h48v26h-72Z" fill="#64E5BB" fill-opacity=".13" stroke="#64E5BB" stroke-width="2" stroke-linejoin="round"/>
+<path d="M195 146h59M195 161h66M195 176h42" stroke="#5d887b" stroke-width="5.5" stroke-linecap="round"/><path d="M6 229h296" stroke="#64E5BB" stroke-opacity=".29" stroke-width="2"/>
+</g>
+  <rect x=".75" y=".75" width="1198.5" height="318.5" rx="21.25" fill="none" stroke="#64E5BB" stroke-opacity=".24" stroke-width="1.5"/>
+ </g>
+</svg>
