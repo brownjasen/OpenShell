@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "OpenShell",
+  "outputfilename": "OpenShell",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm run build",
+  "frontend:dev:watcher": "pnpm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "OpenShell"
+  },
+  "info": {
+    "companyName": "OpenShell",
+    "productName": "OpenShell",
+    "productVersion": "2.0.0",
+    "copyright": "Copyright © 2026 OpenShell",
+    "comments": "Modern Portable SSH & SFTP Workbench"
+  }
+}

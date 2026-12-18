@@ -1,25 +1,23 @@
-/target/
-/.build-cache/
-/.openshell/
-/.idea/
-/dependency-reduced-pom.xml
+# Wails / Go build outputs
+build/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
 *.log
-__pycache__/
-/sources.txt
-/.work2/
-/.tools2/
-.env
-.env.*
-!.env.example
-**/.openshell/
-hosts.json
-workspace.json
-known_hosts*
-*.pem
-*.key
-*.p12
-*.pfx
-id_rsa*
-id_ed25519*
-id_ecdsa*
-*.iml
+
+# Frontend dependencies and generated bindings
+frontend/node_modules/
+frontend/dist/
+frontend/wailsjs/
+
+# Local IDE, legacy caches, and personal OpenShell config
+.idea/
+.vscode/
+.build-cache/
+.openshell/
+target/
+dependency-reduced-pom.xml
+sources.txt
