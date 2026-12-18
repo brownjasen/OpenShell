@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
  <title id="title">OpenShell</title>
- <desc id="desc">OpenShell, a Java Swing SSH and SFTP desktop workbench.</desc>
+ <desc id="desc">OpenShell v2, a Go and Wails SSH and SFTP desktop workbench.</desc>
  <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset=".65" stop-color="#111A2D"/><stop offset="1" stop-color="#12483C"/></linearGradient>
   <linearGradient id="fade"><stop stop-color="#64E5BB" stop-opacity=".9"/><stop offset="1" stop-color="#64E5BB" stop-opacity=".05"/></linearGradient>
@@ -14,11 +14,11 @@
   <circle cx="1084" cy="151" r="223" stroke="#64E5BB" stroke-opacity=".045" stroke-width="1.5" fill="none"/>
   <rect x="0" y="0" width="8" height="320" fill="#64E5BB"/>
   <rect x="60" y="60" width="70" height="4" rx="2" fill="url(#fade)"/>
-  <text x="60" y="91" fill="#64E5BB" font-size="15" font-weight="700" letter-spacing="2">OPENSHELL  /  DESKTOP WORKBENCH</text>
-  <text x="60" y="174" fill="#F2F6FF" font-weight="700" font-size="72" letter-spacing="-1.8">OpenShell</text>
+  <text x="60" y="91" fill="#64E5BB" font-size="15" font-weight="700" letter-spacing="2">OPENSHELL V2  /  DESKTOP WORKBENCH</text>
+  <text x="60" y="174" fill="#F2F6FF" font-weight="700" font-size="72" letter-spacing="-1.8">OpenShell v2</text>
   <text x="60" y="217" fill="#BACBE0" font-weight="400" font-size="24">Remote terminal · SFTP · Resource monitoring</text>
-  <g transform="translate(60 246)"><rect width="93.5" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="46.75" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">JAVA 17</text></g>
-<g transform="translate(163.5 246)"><rect width="76.5" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="38.25" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">SWING</text></g>
+  <g transform="translate(60 246)"><rect width="93.5" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="46.75" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">GO 1.24+</text></g>
+<g transform="translate(163.5 246)"><rect width="76.5" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="38.25" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">WAILS 2</text></g>
 <g transform="translate(250 246)"><rect width="119" height="35" rx="17.5" fill="#64E5BB" fill-opacity=".10" stroke="#64E5BB" stroke-opacity=".36"/><text x="59.5" y="23" fill="#64E5BB" text-anchor="middle" font-size="12" font-weight="700" letter-spacing=".6">SSH / SFTP</text></g>
   <g transform="translate(817 50)">
 <rect x="4" y="15" width="300" height="214" rx="20" fill="#0c1c26" stroke="#64E5BB" stroke-opacity=".48" stroke-width="2"/>
