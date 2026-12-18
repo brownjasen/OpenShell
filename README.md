@@ -1,5 +1,13 @@
 # OpenShell
 
+![OpenShell — Java Swing SSH / SFTP desktop workbench](docs/branding/readme-banner.svg)
+
+<p align="center">
+  <a href="https://github.com/brownjasen/OpenShell/releases/latest">下载安装</a> &nbsp;·&nbsp; <a href="#构建与运行">使用与构建</a> &nbsp;·&nbsp; <a href="#当前实现">功能一览</a> &nbsp;·&nbsp; <a href="#配置与数据">配置与数据</a> &nbsp;·&nbsp; <a href="#验证与后续工作">验证与路线图</a>
+</p>
+
+---
+
 基于 Java Swing 的 SSH / SFTP 桌面工作台。覆盖终端交互、会话管理、远程文件、传输与资源监控。
 
 ## Windows 免安装版
